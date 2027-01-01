@@ -1,7 +1,7 @@
 """Entry point: run ONE model component as its own standalone process.
 
-    python run_model.py --name echo-fast
-    python run_model.py --name programmer   # uses cofiswarm agent JSON if configured
+    python -m ob_code.run_model --name echo-fast
+    python -m ob_code.run_model --name programmer   # uses cofiswarm agent JSON if configured
 
 To serve a real cofiswarm engine, build its InferenceBackend and wrap it:
     from adapters.cofiswarm_model import CofiBackendAdapter

@@ -7,8 +7,10 @@
 set -u
 
 NAME="$1"; shift
-DIR="/Users/caribou/observer"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DIR="${OBSERVER_DIR:-$(cd "$SCRIPT_DIR/.." && pwd)}"
 LOG="$DIR/.run/${NAME}.log"
+mkdir -p "$DIR/.run"
 cd "$DIR" || exit 1
 
 backoff=1

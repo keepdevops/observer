@@ -22,7 +22,7 @@ from recorder.store import HistoryStore
 logger = logging.getLogger(__name__)
 
 HERE = Path(__file__).resolve().parent.parent
-MODELS_YAML = HERE / "config" / "models.yaml"
+MODELS_YAML = HERE / "ob_code" / "models.yaml"
 RUN_DIR = HERE / ".run"
 RESOURCES = ["memory", "cache", "history", "rag", "logs", "swarm-config", "models"]
 

@@ -1,7 +1,7 @@
 """Entry point: run tool workers (each on .tools.<tool>).
 
-    python run_tools.py                 # all tools
-    python run_tools.py --only calc     # one tool
+    python -m ob_code.run_tools                 # all tools
+    python -m ob_code.run_tools --only calc     # one tool
 """
 from __future__ import annotations
 

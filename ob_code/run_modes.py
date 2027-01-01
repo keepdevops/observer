@@ -5,9 +5,9 @@ Default (S1+): each mode (flat / pipeline / cascade / router) runs NATIVELY — 
 HTTP. Pass `--bridge` to fall back to the legacy cofiswarm-dispatch SSE path
 (`DispatchModeBackend`, :8010) during cutover.
 
-    python run_modes.py                      # native bus orchestration (all four modes)
-    python run_modes.py --only pipeline      # one mode
-    python run_modes.py --bridge             # legacy dispatch HTTP/SSE fallback
+    python -m ob_code.run_modes                      # native bus orchestration (all four modes)
+    python -m ob_code.run_modes --only pipeline      # one mode
+    python -m ob_code.run_modes --bridge             # legacy dispatch HTTP/SSE fallback
 """
 from __future__ import annotations
 
