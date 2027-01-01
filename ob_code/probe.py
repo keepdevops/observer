@@ -4,7 +4,7 @@ Subscribes to presence + alert streams, then sends one inference request through
 middle man and prints the reply. Use it to watch a model go online, answer, and — if you
 kill the model first — to see the dependency-aware ALERT instead of a hang.
 
-    python probe.py --model echo-fast --prompt "hello"
+    python -m ob_code.probe --model echo-fast --prompt "hello"
 """
 from __future__ import annotations
 

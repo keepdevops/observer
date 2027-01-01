@@ -5,8 +5,8 @@ model component backed by that agent's live local server (llama.cpp / MLX) via
 `LlamaServerBackend`. The agents then appear in the Observer GUI roster and stream real
 tokens. Additive and read-only: cofiswarm itself is untouched.
 
-    python run_cofiswarm.py                 # all agents
-    python run_cofiswarm.py --only programmer reviewer
+    python -m ob_code.run_cofiswarm                 # all agents
+    python -m ob_code.run_cofiswarm --only programmer reviewer
 """
 from __future__ import annotations
 
